@@ -307,7 +307,7 @@ server <- function(input, output, session) {
       scale_y_continuous(labels = comma) +
       scale_color_brewer(palette = "Set2") +
       labs(x = "Fiscal Year", y = "Reports", color = NULL) +
-      guides(color = guide_legend(nrow = 2)) +
+      guides(color = guide_legend(nrow = 5)) +
       theme_minimal(base_size = 14) +
       theme(legend.position = "bottom", legend.text = element_text(size = 10),
             axis.text = element_text(size = 12))
