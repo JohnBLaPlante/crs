@@ -4,6 +4,9 @@ library(tidyverse)
 library(scales)
 library(bsicons)
 
+
+
+
 # ── Simulated data ─────────────────────────────────────────────────────────────
 
 set.seed(6142)
